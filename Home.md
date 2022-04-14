@@ -16,3 +16,12 @@ images/drawio_in_github.drawio.png
 
 images/demo/drawio_in_github.drawio.png
 ![Alt](images/demo/drawio_in_github.drawio.png)
+
+![ALT](https://github.com/toomore/drawio/blob/main/demo/drawio_in_github.drawio.svg)
+
+<img src="https://github.com/toomore/drawio/blob/main/demo/drawio_in_github.drawio.svg">
+<hr>
+
+https://raw.githubusercontent.com/toomore/drawio/main/demo/drawio_in_github.drawio.svg?sanitize=true
+
+<img src="https://raw.githubusercontent.com/toomore/drawio/main/demo/drawio_in_github.drawio.svg?sanitize=true">
